@@ -1,0 +1,9 @@
+name: ivehadenough
+version: '${version}'
+
+main: dev.dejay.ivehadenough.IveHadEnough
+api-version: '26.4.1'
+load: POSTWORLD
+
+authors: [ DeJayDev ]
+website: https://github.com/dejaydev/ivehadenough
